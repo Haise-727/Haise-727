@@ -2,7 +2,13 @@
 
 CSE student at VIT Chennai (3rd year). I build full-stack web apps, dig into ML systems, and have a growing interest in DevOps and networks.
 
-Currently working on things that sit at the intersection of software and real-world data.
+---
+
+**Currently**
+
+- Building a real-time multiplayer quiz platform
+- Exploring transformer architectures for trajectory prediction on NASA mission data
+- Getting deeper into system design, networking, and containerisation
 
 ---
 
@@ -25,4 +31,7 @@ Currently working on things that sit at the intersection of software and real-wo
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Haise-727&show_icons=true&theme=dark&hide_border=true&hide=prs,issues&count_private=true)
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Haise-727&show_icons=true&theme=dark&hide_border=true&count_private=true&hide=issues,prs" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haise-727&layout=compact&theme=dark&hide_border=true&langs_count=6" />
+</p>
