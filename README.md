@@ -1,20 +1,21 @@
 # Helooo, I'm Harsha
 
 Student at VIT Chennai. I spend most of my time on Linux, making tools for my own
-setup and poking at the backend side of things. Getting into DevOps and cloud.
+setup and poking at the backend side of things. Getting into DevOps and cloud. Open to internships.
 
 **stuff I'm working on**
 
 - [**Ashura**](https://github.com/Haise-727/ashura): my Hyprland desktop on Quickshell. It
-  started as a dotfiles repo and got a little out of hand.
+  started as a dotfiles repo and got a little out of hand. *QML, Lua, Bash, Docker integration*
 - [**wallsong**](https://github.com/Haise-727/wallsong): gives wallpapers their own music,
-  and the link survives moving or editing the file.
+  and the link survives moving or editing the file. *Python CLI, zero dependencies, tested*
 - [**devpit**](https://github.com/Haise-727/devpit): one command to see every repo,
-  container, venv and open port on my machine.
+  container, venv and open port on my machine. *Python, Git, Docker, JSON output*
 - [**The Fable Club**](https://github.com/The-Fable-Club): I built most of our club's
   website and its CMS. Hit publish in the CMS and the site rebuilds itself on Vercel.
+  *Next.js, Supabase (Postgres), GitHub OAuth, Vercel*
 - [**OrbitGuard**](https://github.com/Haise-727/gmat-pred): spots spacecraft trajectory
-  simulations that are going to fail, before they finish running.
+  simulations that are going to fail, before they finish running. *PyTorch, XGBoost*
 
 **what I use**
 
