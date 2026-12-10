@@ -1,7 +1,7 @@
-# hey, I'm Harsha
+# Helooo, I'm Harsha
 
-3rd year CSE at VIT Chennai. I spend most of my time on Linux, making tools for my own
-setup and poking at the backend side of things. Trying to get into DevOps and cloud.
+Student at VIT Chennai. I spend most of my time on Linux, making tools for my own
+setup and poking at the backend side of things. Getting into DevOps and cloud.
 
 **stuff I'm working on**
 
